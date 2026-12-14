@@ -1,2 +1,11 @@
-# arslanerp-downloads
-Public ARSLAN LAN SERVER downloads only. No application source, no secrets, and no customer data.
+# تنزيلات أرسلان
+
+هذا المستودع عام لتنزيل الملفات فقط. لا يحتوي على كود البرنامج، ولا أسرار، ولا بيانات زبائن.
+
+لا يوجد إصدار منشور بعد. بناء ملف التثبيت على ويندوز لم يبدأ لأن رصيد GitHub Actions في المستودع الخاص نفد، وصلاحية هذه الجلسة لا تسمح بحفظ سر قراءة للمستودع الخاص.
+
+لا تحمّل أي ملف من هنا قبل ظهور إصدار يحمل:
+
+- `ArslanLANServer-Setup-x64.exe`
+- `Documentation.zip`
+- `SHA256SUMS.txt`
